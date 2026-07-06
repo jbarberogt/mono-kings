@@ -1,0 +1,87 @@
+:root{
+
+    --mk-black:#121212;
+    --mk-white:#ffffff;
+    --mk-yellow:#FFD54A;
+    --mk-orange:#FF8A00;
+    --mk-light:#F5F5F5;
+
+}
+
+body{
+    background-color:var(--mk-light);
+    overflow-x:hidden;
+}
+
+.hero{
+    padding:80px 0;
+}
+
+.product-card{
+    transition:.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-8px);
+}
+
+.brand-yellow{
+    color:var(--mk-yellow);
+}
+
+.btn-monokings{
+    background-color:var(--mk-orange);
+    color:white;
+    border:none;
+}
+
+.btn-monokings:hover{
+    background-color:#e77800;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+}
+
+.product-card img{
+    height:350px;
+    object-fit:cover;
+}
+
+.product-card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.product-card .card-body{
+    background:white;
+}
+
+.hero img{
+    max-height:500px;
+}
+
+.product-card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.product-card img{
+    height:400px;
+    object-fit:cover;
+}
+
+.product-card .card-body{
+    padding:20px;
+}
+
+.product-card h5{
+    font-weight:700;
+}
+
+.product-card:hover{
+    transform:translateY(-10px);
+}
